@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+/data/
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Original screenshots include browser chrome and local URLs
+assets/Screenshot *.png
