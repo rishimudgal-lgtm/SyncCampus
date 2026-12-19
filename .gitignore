@@ -4,10 +4,30 @@ coverage/
 *.tsbuildinfo
 *.log
 .DS_Store
+Thumbs.db
 /data/
+
+# Local environment and credentials
 .env
 .env.*
 !.env.example
+.envrc
+.npmrc
+.netrc
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*credentials*.json
+*service-account*.json
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# Local deployment metadata
 .vercel/
 
 # Original screenshots include browser chrome and local URLs
